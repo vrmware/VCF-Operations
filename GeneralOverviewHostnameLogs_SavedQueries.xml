@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><alertContent>
+    <LIQueryConfigs>
+        <liQueryConfig id="4f686f0b-20bf-4405-a218-80a0eb57089d" name="Unique error event types">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="crit"/>
+                    <filterValue val="critical"/>
+                    <filterValue val="fail*"/>
+                    <filterValue val="err*"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+        <liQueryConfig id="71126bf8-115e-40bb-931f-3fe3d809af4d" name="Number of events by Hostname">
+            <dateRange range="last5Mins"/>
+        </liQueryConfig>
+        <liQueryConfig id="17b335aa-d69f-41e1-9790-adf9df1b2ef5" name="Number of events over time">
+            <dateRange range="last5Mins"/>
+        </liQueryConfig>
+        <liQueryConfig id="938729ba-0f2f-405d-b614-d8975772b8e6" name="Number of warning events over time">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="warn"/>
+                    <filterValue val="warnings"/>
+                    <filterValue val="warning"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+        <liQueryConfig id="b6afa05d-cb6c-417c-9a00-8a3239eba1c6" name="Unique Warning events">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="warn"/>
+                    <filterValue val="warnings"/>
+                    <filterValue val="warning"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+        <liQueryConfig id="a044ad86-0c4c-4e67-8265-0c06f28c08d8" name="Number of error events over time">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="crit"/>
+                    <filterValue val="critical"/>
+                    <filterValue val="fail*"/>
+                    <filterValue val="err*"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+        <liQueryConfig id="b3d22637-710c-4097-b9f7-ffafeb2599d4" name="Number of error events by hostname">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="crit"/>
+                    <filterValue val="critical"/>
+                    <filterValue val="fail*"/>
+                    <filterValue val="err*"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+        <liQueryConfig id="8bfd5c5d-c14c-4fb0-8318-1363f67a094f" name="Unique event types">
+            <dateRange range="last5Mins"/>
+        </liQueryConfig>
+        <liQueryConfig id="22749e16-5af0-4838-9287-33f38fb687b3" name="Number of warning events by hostname">
+            <dateRange range="last5Mins"/>
+            <queryFilter operator="and">
+                <filterCondition field="text" fieldId="text" operator="contains">
+                    <filterValue val="warn"/>
+                    <filterValue val="warnings"/>
+                    <filterValue val="warning"/>
+                </filterCondition>
+            </queryFilter>
+        </liQueryConfig>
+    </LIQueryConfigs>
+</alertContent>
